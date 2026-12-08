@@ -1,0 +1,11 @@
+*.o
+*.d
+*.asm
+*.sym
+fs.img
+fs.img.bk
+kernel/kernel
+mkfs/mkfs
+user/_*
+user/usys.S
+dist/
